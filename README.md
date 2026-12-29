@@ -1,12 +1,10 @@
-
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,100:2563EB&height=170&text=Dongwoo%20Seo&fontColor=FFFFFF&fontSize=46&fontAlignY=43&desc=Robotics%20%C2%B7%20Control%20%C2%B7%20Robot%20Learning&descSize=17&fontAlignY=70" alt="Dongwoo Seo — Robotics, Control, Robot Learning" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,100:2563EB&height=170&text=Dongwoo%20Seo&fontColor=FFFFFF&fontSize=46&fontAlignY=43&desc=Robotics%20%C2%B7%20Control%20%C2%B7%20Robot%20Learning&descSize=17&descAlignY=70" alt="Dongwoo Seo — Robotics, Control, Robot Learning" />
 </p>
 
 <p align="center">
   <b>로봇을 설계하고, 만들고, 실제로 움직입니다.</b><br>
-  Seoul National University of Science and Technology (SeoulTech)<br>
-  Electrical & Information Engineering<br>
+  SeoulTech · Electrical & Information Engineering<br>
   Minor in Mechanical Engineering
 </p>
 
